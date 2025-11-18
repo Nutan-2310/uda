@@ -1,0 +1,20 @@
+body {
+    background: #111;
+    color: white;
+    font-family: Arial;
+}
+
+.title {
+    text-align: center;
+    padding: 15px;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+#graph-container {
+    width: 95%;
+    margin: auto;
+    background: #222;
+    padding: 10px;
+    border-radius: 15px;
+}
